@@ -67,7 +67,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "mcp", "~> 0.4.0"
+gem "mcp", "~> 0.5.0"
 
 gem "dotenv-rails", "~> 3.2"
 
